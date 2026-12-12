@@ -1,0 +1,37 @@
+{
+  "name": "crepuscule-slog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Office file compiler - paste the script an LLM wrote, get a real .docx/.xlsx/.pptx",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test \"tests/*.test.js\"",
+    "test:browser": "node tests/browser/run.js"
+  },
+  "keywords": [
+    "docx",
+    "xlsx",
+    "pptx",
+    "office",
+    "openxml",
+    "llm"
+  ],
+  "author": "Manish Majhi",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "docx": "^8.5.0",
+    "exceljs": "^4.4.0",
+    "pptxgenjs": "^3.12.0"
+  },
+  "overrides": {
+    "uuid": "^11.1.1",
+    "image-size": "~2.0.4",
+    "glob": "^14.0.7",
+    "unzipper": "^0.12.3",
+    "fast-csv": "5.0.7"
+  }
+}
